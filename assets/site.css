@@ -211,6 +211,8 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
   background: var(--lake); color: var(--teal-dark); margin-bottom: 16px; font-size: 1.5rem;
 }
 .card-icon svg { width: 28px; height: 28px; }
+.contact-email-card { max-width: 520px; }
+.contact-email-card .btn { margin-top: 4px; }
 
 .steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 14px; }
 .steps li {
