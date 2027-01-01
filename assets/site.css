@@ -347,6 +347,15 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
   .rental-card > p:not(.price-plain) { margin-bottom: 10px; }
 }
 
+@media (max-width: 480px) {
+  .pricing-panel { padding-left: 12px; padding-right: 12px; }
+  .price-table th, .price-table td { padding-left: 4px; padding-right: 4px; }
+  .price-table th:first-child { padding-left: 8px; }
+  .price-table thead th { font-size: 0.82rem; }
+  .price-table tbody th { font-size: 0.92rem; line-height: 1.3; }
+  .price-table td { font-size: 1.2rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
